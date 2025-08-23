@@ -3,7 +3,7 @@ WORKDIR /app
 COPY package*.json .
 COPY yarn*.lock .
 RUN yarn
-ENV VITE_API_URL="https://ostrich-heroic-lionfish.ngrok-free.app"
+ENV VITE_API_URL="https://ia-files-service.vy92jd.easypanel.host"
 
 COPY . .
 RUN yarn build
