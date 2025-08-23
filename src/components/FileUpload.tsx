@@ -112,12 +112,12 @@ export function FileUpload({ onUploadSuccess, onUploadError }: FileUploadProps) 
         onUploadSuccess?.(data)
       } else {
         setUploadStatus('error')
-        setErrorMessage(data.error || 'Upload failed')
-        onUploadError?.(data.error || 'Upload failed')
+        setErrorMessage(data.error || 'Falha no upload')
+        onUploadError?.(data.error || 'Falha no upload')
       }
     } catch (error) {
       setUploadStatus('error')
-      const errorMsg = error instanceof Error ? error.message : 'Unknown error occurred'
+      const errorMsg = error instanceof Error ? error.message : 'Erro desconhecido ocorreu'
       setErrorMessage(errorMsg)
       onUploadError?.(errorMsg)
     } finally {

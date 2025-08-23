@@ -46,11 +46,11 @@ function App() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto">
           <div className="space-y-6">
-            <FileUpload 
+            <FileUpload
               onUploadSuccess={handleUploadSuccess}
               onUploadError={handleUploadError}
             />
-            
+
             {uploadedFiles.length > 0 && (
               <div className="bg-white rounded-lg border border-gray-200 p-4">
                 <h3 className="text-sm font-medium mb-3">Arquivos Indexados:</h3>
